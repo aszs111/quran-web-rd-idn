@@ -575,3 +575,7 @@ html[dir=ltr] #maj { direction: ltr; }
 html[dir=ltr] #maj .mjtx { direction: rtl; text-align: justify; }
 html[dir=ltr] .mjchecks label { margin-left: 0; margin-right: 14px; }
 html[dir=ltr] .mjname, html[dir=ltr] .mjbody { font-family: Markazi, serif; }
+
+/* أقسام تُفتح وتُطوى في لوحات المجالس */
+#maj details.mjcard > summary { cursor: pointer; font-weight: 600; color: #1F5C4A; }
+#maj details.mjcard[open] > summary { margin-bottom: 8px; }
