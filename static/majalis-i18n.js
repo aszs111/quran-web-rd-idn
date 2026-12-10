@@ -46,7 +46,7 @@ const MJ_ID = {
   'دخول اللجنة': 'Masuk sebagai komite', 'دخول صاحب المشروع': 'Masuk sebagai pemilik proyek',
   'حساب جديد': 'Akun baru', 'سجّل طالبًا أو طالبة، واختر مقرئك': 'Daftar sebagai santri dan pilih guru Anda',
   'تقدّم مقرئًا أو مقرئة: اطلب الاعتماد من اللجنة': 'Daftar sebagai ustaz/ustazah: ajukan persetujuan kepada komite',
-  'تصفّح المقرئين المعتمدين': 'Lihat para guru yang tersertifikasi', 'ادعم استمرار المشروع': 'Dukung keberlangsungan proyek',
+  'تصفّح المقرئين المعتمدين': 'Lihat para guru yang tersertifikasi',
   'نموذج تجريبي: البيانات على هذا الجهاز وحده. المقرئون الموجودون أسماء تجريبية، ورقمهم السري {0}، ويُدخل كلٌّ منهم برقم إقرائه.':
     'Versi uji coba: data hanya tersimpan di perangkat ini. Para guru yang tercantum adalah nama contoh; PIN mereka {0}, dan masing-masing masuk dengan nomor iqra’-nya.',
   // الدخول
@@ -134,12 +134,17 @@ const MJ_ID = {
   'أرسل الطلب إلى اللجنة': 'Kirim pengajuan ke komite', 'سجّل تلاوة قصيرة': 'Rekam bacaan singkat', 'اكتب الاسم والإجازة': 'Tulis nama dan ijazah',
   'أُرسل طلبك إلى اللجنة. رقم الإقراء المحجوز لك: {0}': 'Pengajuan Anda terkirim ke komite. Nomor iqra’ yang dipesan untuk Anda: {0}',
   'احفظه، وتدخل به مع رقمك السري بعد اعتماد اللجنة.': 'Simpanlah; Anda dapat masuk dengannya beserta PIN setelah disetujui komite.',
-  // الدعم
-  '«مجالس الإقراء» مجانية للمقرئين والطلاب، ولا يُطلب من أحد مال مقابل الإقراء أو الاعتماد أو أي ميزة.':
-    'Majelis Iqra’ gratis bagi para guru dan santri; tidak ada yang dimintai uang untuk pengajaran, sertifikasi, atau fitur apa pun.',
-  'ومن أحبّ أن يُسهم في تكاليف السيرفرات واستمرار التطوير فله ذلك اختيارًا، ولا يرتبط الدعم بأي ميزة ولا يقدَّم الداعم على غيره.':
-    'Siapa yang ingin ikut menanggung biaya server dan keberlanjutan pengembangan boleh melakukannya secara sukarela; dukungan tidak terkait dengan fitur apa pun dan pendukung tidak didahulukan atas yang lain.',
-  'طريقة الدعم (حساب أو رابط) يحددها صاحب المشروع، وتظهر هنا.': 'Cara memberi dukungan (rekening atau tautan) ditentukan oleh pemilik proyek dan akan tampil di sini.',
+  // الاتصال بالسيرفر
+  'نموذج تجريبي: البيانات محفوظة على سيرفر «مثاني». المقرئون الموجودون الآن أسماء تجريبية، ورقمهم السري {0}، ويدخل كلٌّ منهم برقم إقرائه.':
+    'Versi uji coba: data tersimpan di server Mathani. Para guru yang tercantum saat ini adalah nama contoh; PIN mereka {0}, dan masing-masing masuk dengan nomor iqra’-nya.',
+  'جارٍ التحميل…': 'Memuat…', 'جارٍ الإرسال…': 'Mengirim…', 'أعد المحاولة': 'Coba lagi',
+  'بانتظار الاعتماد': 'Menunggu persetujuan', 'تسجيلك بانتظار قبول المقرئ': 'Pendaftaran Anda menunggu diterima oleh guru',
+  'محاولات كثيرة، حاول بعد ربع ساعة': 'Terlalu banyak percobaan, coba lagi 15 menit lagi',
+  'لم يُضبط الرقم السري لصاحب المشروع على السيرفر بعد': 'PIN pemilik proyek belum diatur di server',
+  'تحقق من البيانات المكتوبة': 'Periksa kembali data yang Anda tulis', 'التسجيل أو الصورة غير مقبولة': 'Rekaman atau foto tidak dapat diterima',
+  'الملف كبير جدًّا': 'Berkas terlalu besar', 'سبق أن قيّمت': 'Anda sudah memberi penilaian', 'لا تملك هذه الصلاحية': 'Anda tidak memiliki izin ini',
+  'غير موجود': 'Tidak ditemukan', 'انتهت الجلسة، ادخل من جديد': 'Sesi berakhir, silakan masuk kembali', 'خطأ في السيرفر': 'Terjadi kesalahan di server',
+  'تعذّر الاتصال بالسيرفر': 'Tidak dapat terhubung ke server',
   // تلميح المجالس في TIPS
   'مجالس الإقراء (تجريبي): زر الأشخاص الأخضر في الشريط العلوي يفتح المجالس. سجّل طالبًا واختر مقرئك المعتمد، فتُعطى رقم طالب تدخل به مع رقمك السري بعد قبوله، ثم سمّع عليه بتسجيل مقطع من المصحف، فيصحح لك على الكلمات نفسها ويقدّر مستواك، وتقيّمه أنت بعد ذلك.':
     'Majelis Iqra’ (uji coba): tombol orang berwarna hijau di bilah atas membuka majelis. Daftarlah sebagai santri dan pilih guru tersertifikasi; Anda akan mendapat nomor santri untuk masuk beserta PIN setelah diterima. Lalu setorkan bacaan dengan merekam satu bagian dari mushaf; guru akan mengoreksi langsung pada kata-katanya dan menilai tingkatan Anda, dan Anda dapat menilai guru tersebut.',
