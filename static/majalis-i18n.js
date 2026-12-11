@@ -152,6 +152,10 @@ const MJ_ID = {
   'لم تعيّن مشرفًا بعد.': 'Anda belum menunjuk pengawas.', 'تعيين مشرف عام': 'Tunjuk pengawas umum', 'عيّن المشرف': 'Tunjuk pengawas',
   'عُيّن المشرف، ورقمه {0}': 'Pengawas ditunjuk, nomornya {0}', 'الطلاب وتسميعاتهم': 'Santri dan setoran mereka',
   'لا تسميعات بعد.': 'Belum ada setoran.', 'تسجيل الطالب:': 'Rekaman santri:', 'لم يُصحَّح بعد.': 'Belum dikoreksi.',
+  // شاشة البداية: تبويب المصحف كله، لا التلاوة الصوتية (وهي Murotal في قائمة الآية، فلا يُترجم «التلاوة» هنا)
+  'تبويب التلاوة': 'Tilawah',
+  'شاشة البداية: بعد شعار «مثاني» تظهر شاشة فيها تبويبان كبيران: «التلاوة» يدخلك المصحف بكامل وظائفه، و«مجالس الإقراء» يفتح المجالس مباشرة. وتبقى المجالس متاحة من زر الأشخاص الأخضر في الشريط العلوي.':
+    'Layar pembuka: setelah logo Mathani tampil layar dengan dua tab besar: «Tilawah» membawa Anda ke mushaf dengan seluruh fiturnya, dan «Majelis Iqra’» langsung membuka majelis. Majelis tetap dapat dibuka dari tombol orang berwarna hijau di bilah atas.',
   // تلميح المجالس في TIPS
   'مجالس الإقراء (تجريبي): زر الأشخاص الأخضر في الشريط العلوي يفتح المجالس. سجّل طالبًا واختر مقرئك المعتمد، فتُعطى رقم طالب تدخل به مع رقمك السري بعد قبوله، ثم سمّع عليه بتسجيل مقطع من المصحف، فيصحح لك على الكلمات نفسها ويقدّر مستواك، وتقيّمه أنت بعد ذلك.':
     'Majelis Iqra’ (uji coba): tombol orang berwarna hijau di bilah atas membuka majelis. Daftarlah sebagai santri dan pilih guru tersertifikasi; Anda akan mendapat nomor santri untuk masuk beserta PIN setelah diterima. Lalu setorkan bacaan dengan merekam satu bagian dari mushaf; guru akan mengoreksi langsung pada kata-katanya dan menilai tingkatan Anda, dan Anda dapat menilai guru tersebut.',
