@@ -163,6 +163,10 @@ const MJ_ID = {
   'غُيّر رقمك السري': 'PIN Anda telah diganti', 'الرقم السري الحالي غير صحيح': 'PIN saat ini salah',
   'الرقم السري في مجالس الإقراء: تغيّره بنفسك من زر «تغيير الرقم السري» في أعلى صفحة حسابك: تكتب رقمك الحالي، ثم الجديد مرتين. ويُخرَج حسابك من أجهزتك الأخرى احتياطًا، فتدخل فيها بالرقم الجديد.':
     'PIN di Majelis Iqra’: Anda dapat menggantinya sendiri dari tombol «Ganti PIN» di bagian atas halaman akun Anda: tulis PIN saat ini, lalu PIN baru dua kali. Demi keamanan, akun Anda dikeluarkan dari perangkat lain; masuklah di sana dengan PIN baru.',
+  // حذف الحسابات (صاحب المشروع)
+  'حذف': 'Hapus', 'ولك حذف أي حساب نهائيًّا.': 'Anda juga dapat menghapus akun mana pun secara permanen.',
+  'حذف «{0}» نهائيًّا مع كل ما يخصه من تسميعات وتسجيلات وتقييمات؟ لا يمكن التراجع عن هذا.': 'Hapus «{0}» secara permanen beserta seluruh setoran, rekaman, dan penilaiannya? Tindakan ini tidak dapat dibatalkan.',
+  'حُذف «{0}»': '«{0}» telah dihapus',
   // تلميح المجالس في TIPS
   'مجالس الإقراء (تجريبي): زر الأشخاص الأخضر في الشريط العلوي يفتح المجالس. سجّل طالبًا واختر مقرئك المعتمد، فتُعطى رقم طالب تدخل به مع رقمك السري بعد قبوله، ثم سمّع عليه بتسجيل مقطع من المصحف، فيصحح لك على الكلمات نفسها ويقدّر مستواك، وتقيّمه أنت بعد ذلك.':
     'Majelis Iqra’ (uji coba): tombol orang berwarna hijau di bilah atas membuka majelis. Daftarlah sebagai santri dan pilih guru tersertifikasi; Anda akan mendapat nomor santri untuk masuk beserta PIN setelah diterima. Lalu setorkan bacaan dengan merekam satu bagian dari mushaf; guru akan mengoreksi langsung pada kata-katanya dan menilai tingkatan Anda, dan Anda dapat menilai guru tersebut.',
