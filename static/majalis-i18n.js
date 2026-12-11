@@ -156,6 +156,13 @@ const MJ_ID = {
   'تبويب التلاوة': 'Tilawah',
   'شاشة البداية: بعد شعار «مثاني» تظهر شاشة فيها تبويبان كبيران: «التلاوة» يدخلك المصحف بكامل وظائفه، و«مجالس الإقراء» يفتح المجالس مباشرة. وتبقى المجالس متاحة من زر الأشخاص الأخضر في الشريط العلوي.':
     'Layar pembuka: setelah logo Mathani tampil layar dengan dua tab besar: «Tilawah» membawa Anda ke mushaf dengan seluruh fiturnya, dan «Majelis Iqra’» langsung membuka majelis. Majelis tetap dapat dibuka dari tombol orang berwarna hijau di bilah atas.',
+  // تغيير الرقم السري
+  'تغيير الرقم السري': 'Ganti PIN', 'الرقم السري الحالي': 'PIN saat ini', 'الرقم السري الجديد': 'PIN baru', 'احفظ الرقم الجديد': 'Simpan PIN baru',
+  'بعد التغيير يُخرَج حسابك من أجهزتك الأخرى احتياطًا، فتدخل فيها بالرقم الجديد.': 'Setelah diganti, akun Anda dikeluarkan dari perangkat lain demi keamanan; masuklah di sana dengan PIN baru.',
+  'اكتب رقمك السري الحالي': 'Tulis PIN Anda saat ini', 'الرقم الجديد هو نفسه الحالي': 'PIN baru sama dengan PIN saat ini',
+  'غُيّر رقمك السري': 'PIN Anda telah diganti', 'الرقم السري الحالي غير صحيح': 'PIN saat ini salah',
+  'الرقم السري في مجالس الإقراء: تغيّره بنفسك من زر «تغيير الرقم السري» في أعلى صفحة حسابك: تكتب رقمك الحالي، ثم الجديد مرتين. ويُخرَج حسابك من أجهزتك الأخرى احتياطًا، فتدخل فيها بالرقم الجديد.':
+    'PIN di Majelis Iqra’: Anda dapat menggantinya sendiri dari tombol «Ganti PIN» di bagian atas halaman akun Anda: tulis PIN saat ini, lalu PIN baru dua kali. Demi keamanan, akun Anda dikeluarkan dari perangkat lain; masuklah di sana dengan PIN baru.',
   // تلميح المجالس في TIPS
   'مجالس الإقراء (تجريبي): زر الأشخاص الأخضر في الشريط العلوي يفتح المجالس. سجّل طالبًا واختر مقرئك المعتمد، فتُعطى رقم طالب تدخل به مع رقمك السري بعد قبوله، ثم سمّع عليه بتسجيل مقطع من المصحف، فيصحح لك على الكلمات نفسها ويقدّر مستواك، وتقيّمه أنت بعد ذلك.':
     'Majelis Iqra’ (uji coba): tombol orang berwarna hijau di bilah atas membuka majelis. Daftarlah sebagai santri dan pilih guru tersertifikasi; Anda akan mendapat nomor santri untuk masuk beserta PIN setelah diterima. Lalu setorkan bacaan dengan merekam satu bagian dari mushaf; guru akan mengoreksi langsung pada kata-katanya dan menilai tingkatan Anda, dan Anda dapat menilai guru tersebut.',
